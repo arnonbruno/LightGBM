@@ -19,9 +19,9 @@ LightGBM is a gradient boosting framework that uses tree based learning algorith
 
 For further details, please refer to [Features](https://github.com/Microsoft/LightGBM/blob/master/docs/Features.rst).
 
-Benefitting from these advantages, LightGBM is being widely-used in many [winning solutions](https://github.com/Microsoft/LightGBM/blob/master/examples/README.md#machine-learning-challenge-winning-solutions) of machine learning competitions.
+The bundled [examples](examples/README.md#machine-learning-challenge-winning-solutions) list historical competition solutions that used LightGBM.
 
-[Comparison experiments](https://github.com/Microsoft/LightGBM/blob/master/docs/Experiments.rst#comparison-experiment) on public datasets show that LightGBM can outperform existing boosting frameworks on both efficiency and accuracy, with significantly lower memory consumption. What's more, [parallel experiments](https://github.com/Microsoft/LightGBM/blob/master/docs/Experiments.rst#parallel-experiment) show that LightGBM can achieve a linear speed-up by using multiple machines for training in specific settings.
+The bundled [comparison experiments](docs/Experiments.rst#comparison-experiment) report results against the tested XGBoost configurations on five datasets, and the [parallel experiment](docs/Experiments.rst#parallel-experiment) reports scaling on a particular Criteo workload and hardware setup. These historical results do not establish present-day state of the art or a general speed guarantee; the tables do not report uncertainty intervals.
 
 News
 ----
@@ -65,7 +65,7 @@ SHAP (model output explainer): https://github.com/slundberg/shap
 
 MMLSpark (Spark-package): https://github.com/Azure/mmlspark
 
-ML.NET (.NET/C#-package): https://github.com/dotnet/machinelearning
+[ML.NET](https://github.com/dotnet/machinelearning) (.NET/C#-package)
 
 Dask-LightGBM (distributed and parallel Python-package): https://github.com/dask/dask-lightgbm
 
